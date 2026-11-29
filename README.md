@@ -21,12 +21,22 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
-| Register | Add training |
+### What is new in version 6
+
+- **Employee profile**: joining date, grade, employment type, location, line manager, email. Safe forms with checks under each field; the same checks apply to CSV and Excel import.
+- **Reports with filters**: department, section, team, trainer, type, status, one training. The download matches what you see.
+- **Training dates and status**: start, end, "In progress", "Starts in 5 days", "Day 2 of 3", progress bar.
+- **Training impact**: Kirkpatrick levels 1 to 4, KPI before and after, ROI, effectiveness index, outcome sheet per training.
+- **Insights page** with charts you can also download as pictures, and visual dashboards for employee, line manager and trainer.
+
+| Insights | Training impact |
 |---|---|
-| ![Register](register.png) | ![Add training](add-training.png) |
-| ![Login](login.png) | ![Reports](reports.png) |
-| ![Employee page](employee.png) | ![Trainer page](trainer.png) |
-| ![Access](access.png) | |
+| ![Insights](insights.png) | ![Training impact](training-impact.png) |
+| ![More charts](insights-charts.png) | ![Phone](insights-phone.png) |
+| ![Employee page](employee.png) | ![Line manager](manager.png) |
+| ![Trainer page](trainer.png) | ![People](people.png) |
+| ![Register](register.png) | ![Reports](reports.png) |
+| ![Login](login.png) | ![Access](access.png) |
 
 ## Demo and full version
 
@@ -52,6 +62,7 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 
 - Data stays in your own browser. Nothing is sent to a server, and nothing is shared between visitors.
 - The passcode and viewer codes are checked inside the browser. They keep casual visitors out but are not bank-level security. Use fictional data only.
+- A KPI that moves after training shows association, not proof. Benefit figures are estimates entered by HR.
 - Version 1 has no email or SMS, no live exchange rates and no sync between computers.
 - Tested in Chromium only (see [test report](TEST_REPORT.md)).
 

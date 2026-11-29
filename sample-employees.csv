@@ -1,0 +1,4 @@
+﻿Name,Designation,Department,Section,Team,Joining date,Grade,Employment type,Location,Reports to (ID),Email,Time zone,Active
+Ayesha Siddiqua,Training Coordinator,Human Resources,Talent,Learning and Development,2024-03-15,G2,Permanent,Dhaka HQ,E-0003,ayesha.siddiqua@example.org,Asia/Dhaka,Yes
+Omar Faruk,Sales Executive,Sales,Retail,Dhaka Retail,15/08/2025,G2,Probation,Dhaka HQ,E-0019,omar.faruk@example.org,Asia/Dhaka,Yes
+Mei Chen,Regional Analyst,IT,Systems,Applications,1 Feb 2022,G3,Contract,Singapore,,mei.chen@example.org,Asia/Singapore,Yes

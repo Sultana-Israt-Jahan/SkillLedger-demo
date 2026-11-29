@@ -1,5 +1,23 @@
 # SkillLedger changelog
 
+## v6.1.0 (employee sign-in from the database, live roles, Power BI pack)
+- Sign-in ID is the Employee ID. In Access, the Owner sets one starter passcode; every employee in People gets an account automatically (also for new, imported and edited employees; inactive employees are switched off). The first sign-in forces a personal passcode. Everyone can change their passcode in Settings. The Owner can reset one account to the starter.
+- Roles follow the employee database: a person with people reporting to them gets a Team view (direct and indirect reports); "Head of this department" (new tick in the employee form) shows the whole department. Change Reports to or the tick in People and access follows at the next page load.
+- New joiners (first 90 days): the Insights table now lists every new joiner with attended, nominated and status, not only the untrained.
+- "Download data for Power BI": Excel with Employees, Trainings, Participation and KPIs as keyed tables plus a ReadMe on relationships.
+- Manual chapter 21 (EN/BN). Honest limit: data and accounts live in the browser that holds them; other people can sign in only there until a server version exists. A common starter passcode is weak by nature, so it is limited to the first sign-in.
+
+## v6.0.0 (employee profile, safe forms, report filters, dates, training impact, Insights)
+- **Employee database**: each person now has joining date, grade, employment type (Permanent, Contract, Probation, Intern, Part-time), location, line manager and work email. Time with us and a "New" tag (first 90 days) are calculated from the joining date. People table has new columns and filters (type, time with us).
+- **Safe forms**: the employee form checks every field before saving and shows the problem under the field (real date, not before 1960 or over a year ahead, valid and unique email, manager picked from the list, no reporting loop, length limits). Department, section, team, grade and location are matched to existing spelling. Possible duplicate names ask for a second Save. Import (CSV and Excel) uses the same checks, accepts 2024-03-15, 15/03/2024, 15.03.2024, 15 Mar 2024 and Excel dates, links managers by ID or name, and shows row errors. New sample template. Export (CSV, Excel) includes all new fields.
+- **Reports**: filters by department, section, team, trainer, type, status and one training. CSV, Excel and PDF downloads now follow the filters and print the period and filters used. By-training report shows start date, end date and status. With a department filter, only that department's nominees and their exact cost share are counted.
+- **Dates and indicators**: new status "In progress". Register and Training file show "Starts in N days", "Day X of Y, ends in N days", "Ended N days ago" with a progress bar.
+- **Training impact**: in every Training file, HR can enter applied-on-the-job %, estimated money benefit and up to four KPIs (before, after, target, optional comparison group). The system shows Kirkpatrick levels 1 to 4, ROI, an effectiveness index and a verdict, and downloads a one-training outcome sheet (CSV, Excel, PDF).
+- **Insights page**: evidence by Kirkpatrick level, outcome explorer for one training, nomination-to-pass funnel, KPI change, ROI, most and least effective trainings, coverage by department, department by month heat map, learning by time with the company, new joiners not yet trained, hours by grade. Every chart has a data table view and a PNG download.
+- **Role dashboards**: Employee (attendance donut, test scores with pass mark, upcoming and running trainings), Line manager and Head (12-month coverage, hours per person, tenure, people needing attention, new joiners), Trainer (feedback and pass rate per training, attendance, schedule).
+- Demo data now carries joining dates, KPIs, applied % and benefits (fictional). Bangla text for all new screens and manual chapters 18 to 20 (mine, needs your review).
+- Honest limits: a KPI that moves after training shows association, not proof; benefit is an HR estimate; missing data is shown as missing. Data still lives in the browser; roles and passcodes are enforced in the browser only.
+
 ## v5.1.0 (header, recovery, Access panel, Excel import)
 - Header redone: on desktop one clean row (Home, Dashboard, Register, Add training, People, Reports, More). On phones only the logo and a menu button show; language and Sign out moved inside the menu, which scrolls if it is long.
 - Wrong passcode: after 5 tries the form locks with a live countdown ("Try again in 27 seconds"), buttons disabled, and the lock survives a page reload.
