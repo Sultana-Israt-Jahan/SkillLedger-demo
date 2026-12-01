@@ -1,5 +1,13 @@
 # SkillLedger changelog
 
+## v6.2.0 (compliance tracking and skill-gap matrix)
+- **Compliance**: new page. HR adds rules (name, competency that satisfies it, validity in months or one-off, warning period, department or everyone, grace days for new joiners). Status per person and rule: Compliant, Due soon, Expired, Not completed, New joiner not yet due, plus Booked when already nominated to an upcoming training. A training counts when the person was present (and passed, if it has an assessment); HR can also record a completion date for older training. Tiles, compliance by rule, expired or not completed by department/team/designation, next 90 days, filters, CSV and Excel that follow the filters.
+- **Skills**: new page. Role profiles (designation in a department, department, or everyone; the most specific wins) set required levels 1 to 5. HR and line managers rate people by tapping a cell; heads and managers can rate only people in their scope, never themselves; employees cannot rate. Matrix of current over required, heat map of average gap, people below required by competency, Closing the gaps with upcoming trainings, CSV and Excel.
+- Employees see My mandatory training and My skills compared with my role in My learning; heads and managers get summary cards in Team view and the two pages for their own people. Employees and trainers are redirected away from the two pages.
+- Power BI pack now has six tables (new: Compliance, SkillGap).
+- Manual chapter 22 (EN/BN), Terms now chapter 23. Bangla text for all new screens (mine, needs your review).
+- Honest limits: a level is only what a person rated, never inferred from attendance; no bulk import of past completions or ratings yet; data stays in the browser.
+
 ## v6.1.0 (employee sign-in from the database, live roles, Power BI pack)
 - Sign-in ID is the Employee ID. In Access, the Owner sets one starter passcode; every employee in People gets an account automatically (also for new, imported and edited employees; inactive employees are switched off). The first sign-in forces a personal passcode. Everyone can change their passcode in Settings. The Owner can reset one account to the starter.
 - Roles follow the employee database: a person with people reporting to them gets a Team view (direct and indirect reports); "Head of this department" (new tick in the employee form) shows the whole department. Change Reports to or the tick in People and access follows at the next page load.

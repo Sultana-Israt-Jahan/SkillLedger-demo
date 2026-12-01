@@ -21,6 +21,16 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
+### What is new in version 6.2
+
+- **Compliance tracking**: HR sets rules for mandatory training (for example Workplace Safety every 12 months for Operations). Each person is Compliant, Due soon, Expired, Not completed, or a New joiner not yet due. A training attended (and passed, where there is an assessment) counts, and HR can record completions from before the system. Anyone already nominated to an upcoming training shows as Booked. Tiles, charts by rule and by department, the next 90 days of expiries, filters, and CSV or Excel downloads that follow the filters.
+- **Skill-gap matrix**: role profiles say which level (1 Awareness to 5 Expert) each competency needs for a designation, a department or everyone. HR and line managers rate people; the system never guesses a level from attendance. Matrix of current over required, average gap by department and competency, people below required by competency, and the upcoming trainings that can close each gap.
+- Employees see their own mandatory training and skills in My learning. Heads and line managers see their own people. Both tables are in the Power BI data pack (now six tables).
+
+| Compliance | Skill-gap matrix |
+|---|---|
+| ![Compliance](compliance.png) | ![Skill-gap matrix](skills.png) |
+
 ### What is new in version 6
 
 - **Employee profile**: joining date, grade, employment type, location, line manager, email. Safe forms with checks under each field; the same checks apply to CSV and Excel import.
@@ -37,6 +47,10 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 | ![Trainer page](trainer.png) | ![People](people.png) |
 | ![Register](register.png) | ![Reports](reports.png) |
 | ![Login](login.png) | ![Access](access.png) |
+
+## Documentation
+
+[SkillLedger_Documentation.pdf](SkillLedger_Documentation.pdf) (8 pages): problem, features, roles, impact model, compliance and skill gaps, design, responsible AI use, verification, limits and roadmap.
 
 ## Demo and full version
 
@@ -64,13 +78,15 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 - The passcode and viewer codes are checked inside the browser. They keep casual visitors out but are not bank-level security. Use fictional data only.
 - A KPI that moves after training shows association, not proof. Benefit figures are estimates entered by HR.
 - Version 1 has no email or SMS, no live exchange rates and no sync between computers.
+- Compliance and skill levels come only from what HR and managers record plus attended trainings; there is no bulk import of past completions or ratings yet.
 - Tested in Chromium only (see [test report](TEST_REPORT.md)).
 
 ## Roadmap
 
-- **v2:** employee directory, nominations, attendance, cost distribution, reports by trainer, employee, team and department.
-- **v3:** personal assessment links, employee portal, exam history, manager views.
-- **v4:** result import, optional sync, follow-up kit, AI helpers.
+- **Next:** server connection with real sign-in (free tier), so different people can use one shared dataset.
+- A Power BI dashboard built on the data pack.
+- Bulk import of past compliance completions and skill ratings.
+- Bangla wording review by a native reviewer.
 
 ## How it was built
 

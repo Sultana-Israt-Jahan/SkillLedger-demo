@@ -36,3 +36,11 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Power BI pack: opens as a workbook with ReadMe, Employees, Trainings, Participation (248 rows in the demo) and KPIs. New joiners table lists all 7 demo joiners. Passed.
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
+
+## Version 6.2 test summary (Chromium, headless)
+- New suite t24, 70 checks: month and day arithmetic (month-end clamp, leap day), status rules (expires today is Due soon, expired yesterday, one-off never expires, new joiner inside and past the grace days), training-based completion (present counts, absent does not, failed assessment does not, passed does), every applicable person listed, filters narrow rows, CSV rows equal filtered rows and carry the filter lines, Excel downloads, rule and profile forms (empty name, duplicate name, duplicate profile refused), recorded completion makes a person compliant, future date refused, gap equals required minus rated, a surplus gives no gap, unrated gives no gap, most specific profile wins, rating saved and cleared, Power BI pack has seven sheets including Compliance and SkillGap.
+- Roles: head sees only own department and rates only in scope; line manager rates people in scope, not others and not self; employee sees own cards, no nav entry, is redirected from both pages and cannot rate; trainer is redirected; HR sees all and can record.
+- Phone width: no horizontal scrolling on Compliance, Skills, Insights, Home, My learning, Team. Bangla: no missing translations on the new pages.
+- t25, 12 checks in the private build: starts empty with clear empty states, rule created by typing, completion recorded by typing, profile and rating saved, data survives a reload.
+- Regression: t1, t2, t4, t14 to t22 pass; t3 keeps its one known false alarm (a person's name passing through the translator).
+- Not tested: Excel, Word or Power BI opening the downloads, Safari, Firefox, real phones, two devices.
