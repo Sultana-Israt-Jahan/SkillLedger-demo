@@ -37,6 +37,13 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.0 test summary (Chromium, headless)
+- New suite t26, 35 checks (demo build): nine seeded cases open and their signature chains verify; wrong passcode refused; owner signs, execution recorded, follow-ups scheduled, closing report written and signed through to a closed case with a stored approved copy; on-behalf signing flagged; a changed field after signing is detected; approved copy downloads; new case from an example, submitted, returned; CSV register downloads.
+- Visibility: HR and Owner see all; head sees only own department; line manager sees own team and own people, no department cases, cannot sign another role's step; employee and trainer have no Cases page and an empty list.
+- t27, 9 checks (private build): empty state, case created by typing, wrong passcode refused, own passcode accepted, PDF attached and an .exe refused, data survives a reload.
+- t24 (70) and t25 (12) updated and passing (Power BI pack now eight sheets); Bangla: no missing translations on the new pages. Regression t14 to t22 pass.
+- Not tested: opening the downloaded report in Word, approvals by two people on two devices, Safari, Firefox, real phones. The signature check is inside one browser, so it is not tamper-proof against someone with access to that browser's storage.
+
 ## Version 6.2 test summary (Chromium, headless)
 - New suite t24, 70 checks: month and day arithmetic (month-end clamp, leap day), status rules (expires today is Due soon, expired yesterday, one-off never expires, new joiner inside and past the grace days), training-based completion (present counts, absent does not, failed assessment does not, passed does), every applicable person listed, filters narrow rows, CSV rows equal filtered rows and carry the filter lines, Excel downloads, rule and profile forms (empty name, duplicate name, duplicate profile refused), recorded completion makes a person compliant, future date refused, gap equals required minus rated, a surplus gives no gap, unrated gives no gap, most specific profile wins, rating saved and cleared, Power BI pack has seven sheets including Compliance and SkillGap.
 - Roles: head sees only own department and rates only in scope; line manager rates people in scope, not others and not self; employee sees own cards, no nav entry, is redirected from both pages and cannot rate; trainer is redirected; HR sees all and can record.

@@ -21,6 +21,21 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
+### What is new in version 7.0
+
+- **Problem cases**: find the root cause first, then choose the action. A case can be about one person, a team or a department. It carries the problem, evidence, root causes, the action plan (training is only one of the options), owner and executors, dates, budget and a success measure.
+- **Staged approval with passcode signatures**: proposal (owner, HR, team head, division head, management) and closing report (owner, team head, division head, HR, management). Each signature stores name, role, time and a chained fingerprint; an integrity check shows if anything changed afterwards. It is an internal approval, not a government-recognised digital signature.
+- Execution record, 30/60/90 day follow-ups, closing report, locked approved copy, Print / PDF, downloadable report, hand-signed scan attachments, case history and register download.
+- History insight: root causes found, actions chosen and outcomes of closed cases. Case privacy: only the owner, the heads concerned, HR and the Owner see a case; employees see only their agreed plan.
+
+| Cases overview | A closed case |
+|---|---|
+| ![Cases](cases.png) | ![Closed case](case-closed.png) |
+
+| Signing | New case |
+|---|---|
+| ![Signing](case-sign.png) | ![New case](case-form.png) |
+
 ### What is new in version 6.2
 
 - **Compliance tracking**: HR sets rules for mandatory training (for example Workplace Safety every 12 months for Operations). Each person is Compliant, Due soon, Expired, Not completed, or a New joiner not yet due. A training attended (and passed, where there is an assessment) counts, and HR can record completions from before the system. Anyone already nominated to an upcoming training shows as Booked. Tiles, charts by rule and by department, the next 90 days of expiries, filters, and CSV or Excel downloads that follow the filters.
@@ -78,12 +93,14 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 - The passcode and viewer codes are checked inside the browser. They keep casual visitors out but are not bank-level security. Use fictional data only.
 - A KPI that moves after training shows association, not proof. Benefit figures are estimates entered by HR.
 - Version 1 has no email or SMS, no live exchange rates and no sync between computers.
+- Case approvals are checked inside one browser; approvals by several people on different devices need the server version. Attached files are limited to 400 KB each.
 - Compliance and skill levels come only from what HR and managers record plus attended trainings; there is no bulk import of past completions or ratings yet.
 - Tested in Chromium only (see [test report](TEST_REPORT.md)).
 
 ## Roadmap
 
-- **Next:** server connection with real sign-in (free tier), so different people can use one shared dataset.
+- **Next (v7.1, v7.2):** annual plan and budget, trainers and vendors, development plans, onboarding, certificates; full-period report and wider insights.
+- **Then:** server connection with real sign-in (free tier), so different people can use one shared dataset.
 - A Power BI dashboard built on the data pack.
 - Bulk import of past compliance completions and skill ratings.
 - Bangla wording review by a native reviewer.
