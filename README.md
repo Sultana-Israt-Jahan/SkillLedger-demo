@@ -21,6 +21,20 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
+### What is new in version 7.1
+
+- **Phone-safe charts** and even card layout. **Reach by department** (none, 1, 2, 3+ trainings) with a named list **Who has not been trained**.
+- **Home** shows what needs me today by role; **Dashboard** has a *Problems to solutions* view.
+- **Cases**: editable 5-Whys question bank, *Ask AI (copy prompt)*, signature images instead of fingerprints in approval and closing tables, comments typed online or on paper with the scan shown inline.
+
+| Home: what needs me today | Problems to solutions |
+|---|---|
+| ![Home](home.png) | ![Problems](problems.png) |
+
+| Reach by department | 5 Whys in a case |
+|---|---|
+| ![Reach](insights-reach.png) | ![5 Whys](case-form.png) |
+
 ### What is new in version 7.0
 
 - **Problem cases**: find the root cause first, then choose the action. A case can be about one person, a team or a department. It carries the problem, evidence, root causes, the action plan (training is only one of the options), owner and executors, dates, budget and a success measure.

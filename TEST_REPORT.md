@@ -37,6 +37,20 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.1 test summary (Chromium, headless)
+
+| Area | Result |
+|---|---|
+| New t28: Home Today panel, Reach by department, named untrained list, Problems view, 5-Whys questions follow causes, custom question, AI prompt text, signature stored and shown, paper comment with inline scan, report with signature, scan, 5 Whys and small integrity line, signature required, question bank edit, no page errors | 39 pass |
+| t26 (cases, demo) with signature drawing | 35 pass |
+| t27 (cases, private build, real passcodes) | 9 pass |
+| t24 (exports, Bangla complete on new pages) | 70 pass |
+| t25 | 12 pass |
+| t14 to t22 regression | pass (t19 label updated for the renamed chart) |
+| Layout at 390, 820 and 1366 px: no horizontal scroll, charts readable | pass |
+
+Not tested: real phones, Safari, Firefox, touch drawing on a real screen, two devices.
+
 ## Version 7.0 test summary (Chromium, headless)
 - New suite t26, 35 checks (demo build): nine seeded cases open and their signature chains verify; wrong passcode refused; owner signs, execution recorded, follow-ups scheduled, closing report written and signed through to a closed case with a stored approved copy; on-behalf signing flagged; a changed field after signing is detected; approved copy downloads; new case from an example, submitted, returned; CSV register downloads.
 - Visibility: HR and Owner see all; head sees only own department; line manager sees own team and own people, no department cases, cannot sign another role's step; employee and trainer have no Cases page and an empty list.

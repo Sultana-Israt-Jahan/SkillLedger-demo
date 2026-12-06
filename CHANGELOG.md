@@ -1,5 +1,16 @@
 # SkillLedger changelog
 
+## v7.1.0 (polish: phone-safe charts, who was reached, daily to-do, 5-Whys, signature images)
+- **Charts**: every chart now sizes itself to the screen, so text stays readable on a phone; cards no longer stretch to uneven heights on laptop or tablet.
+- **Reach by department** replaces "Who got trained: coverage by department". It shows, for each department, how many people attended none, 1, 2 or 3 or more trainings in the chosen period, with a data table. New list **Who has not been trained**: name, department, team, joining date and last training. Heads and managers see only their own people.
+- **Home**: a **What needs me today** panel by role (signatures waiting, follow-ups due, cases past due date, compliance expiring and overdue, feedback pending), each number links to its page. Smaller welcome banner; quick-action tiles are the same size.
+- **Dashboard**: new view **Problems to solutions** (open cases, closed and resolved share, follow-ups due, compliance rate, average skill gap, root causes, actions chosen, action against root cause).
+- **Cases, 5 Whys**: a built-in, editable question bank per root cause. Questions follow the causes ticked; answers are saved with the case and printed in the report. Add your own questions per case; HR and the Owner can edit the bank. **Ask AI (copy prompt)** builds a ready prompt from the case and answers so far to paste into any AI chat (no AI runs inside the page; it is a static page with no server).
+- **Signatures**: each signer draws or uploads a signature image once (remembered on that browser) and it appears in the approval and closing tables and in the report. The fingerprint moved to a small "Integrity details" line. The image is part of the signed fingerprint.
+- **Comments**: per step, typed online or written on paper with the scan attached; the scan shows inline next to the step and in the report. Attachments show inline previews (images) or open in a new tab (PDF).
+- Bangla text for all new screens (mine, needs your review). Version number 7.1.0.
+- Honest limits: a drawn signature is an internal approval, not a legal digital signature; signatures and the question bank live in the browser that holds them until a server version exists; scans stay small (400 KB).
+
 ## v7.0.0 (problem cases: root cause first, staged approval, signed closing report)
 - **Cases**: new page. A case records a problem (one person, a team or a department), the evidence, the root causes found (ten cause types, method used, how it was found), the action chosen (training, coaching, recognition, process change, tools, role or workload change, support, policy or communication, or no action), the person responsible, who carries it out, dates, budget, how success is measured, baseline and target, and optional linked trainings. While actions are chosen, the page shows what earlier cases with the same cause tried and how closed cases ended (facts, not advice).
 - **Approval chains**: proposal = owner, HR review, team head, division head, management (team head skipped for a department case). Closing report = owner, team head, division head, HR, management. Steps are signed in order. A reviewer can return a case with a comment; management can reject a proposal; the Owner can sign on behalf of an absent role and it is marked.
