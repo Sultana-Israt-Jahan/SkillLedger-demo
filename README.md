@@ -21,6 +21,14 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
+### What is new in version 7.2
+
+- **Annual training plan and budget**: plan the year from evidence (compliance, skill gaps, problem cases), set a budget by department, link each item to its training, and compare plan with what was spent. Download as CSV or Excel; included in the Power BI pack.
+
+| Annual plan (laptop) | Annual plan (phone) |
+|---|---|
+| ![Plan](plan.png) | ![Plan on phone](plan-phone.png) |
+
 ### What is new in version 7.1
 
 - **Phone-safe charts** and even card layout. **Reach by department** (none, 1, 2, 3+ trainings) with a named list **Who has not been trained**.

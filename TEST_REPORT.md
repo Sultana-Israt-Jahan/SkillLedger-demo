@@ -37,6 +37,19 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.2 test summary (Chromium, headless)
+
+| Area | Result |
+|---|---|
+| New t29: plan page, seed items, evidence suggestions without duplicates, add, validate, save, budget, filters, CSV and Excel, head read-only and scoped, manager and employee redirected | 22 pass |
+| t28 (7.1 features) | 39 pass |
+| t26, t27 (cases) | 35 and 9 pass |
+| t24 (exports, Power BI pack now 8 tables, Bangla complete) | 70 pass |
+| t25 | 12 pass |
+| t14 to t21 regression | pass |
+
+Not tested: real phones, Safari, Firefox, two devices.
+
 ## Version 7.1 test summary (Chromium, headless)
 
 | Area | Result |

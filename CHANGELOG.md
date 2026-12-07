@@ -1,5 +1,14 @@
 # SkillLedger changelog
 
+## v7.2.0 (annual training plan and budget)
+- **Annual plan** page (HR, Owner; heads of department see their own department, read only). Pick the financial year and plan items with department (or shared), source, month, people, hours, type, planned cost, status and a note.
+- **Suggested from the evidence**: compliance rules with people expired or due soon, competencies where people are below the required level, and open cases whose action includes training. Nothing is added unless you press Add to plan; items already planned are not suggested again.
+- **Budget by department** (plus a shared line): budget, planned, spent, left, and an Over budget flag. Charts for budget used by department and plan by month, each with a data table.
+- **Link to the real training**: choosing a training from the register turns the item into Scheduled or Delivered and takes Spent from that training's cost.
+- **Download**: plan and budget as CSV or Excel for the selected year. Power BI pack now has eight tables plus ReadMe (new: Plan).
+- Manual chapter 24 (EN/BN), Terms of use now chapter 25. Bangla text for all new screens (mine, needs your review). Demo has ten fictional plan items and department budgets.
+- Honest limits: Spent counts only linked trainings; plans and budgets live in this browser until the server version exists; trainers or vendors, individual development plans, onboarding and certificates are still to come.
+
 ## v7.1.0 (polish: phone-safe charts, who was reached, daily to-do, 5-Whys, signature images)
 - **Charts**: every chart now sizes itself to the screen, so text stays readable on a phone; cards no longer stretch to uneven heights on laptop or tablet.
 - **Reach by department** replaces "Who got trained: coverage by department". It shows, for each department, how many people attended none, 1, 2 or 3 or more trainings in the chosen period, with a data table. New list **Who has not been trained**: name, department, team, joining date and last training. Heads and managers see only their own people.
