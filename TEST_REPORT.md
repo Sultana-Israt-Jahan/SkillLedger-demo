@@ -37,6 +37,10 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.8 test summary
+
+All earlier suites re-run and pass (t14 to t34). Older suites that start the private build now tick the test-records box explicitly, because it is no longer ticked by default. New suite t35 (7 checks): the private build starts empty with the box unticked, every page opens on empty data without errors. New suite t36 (19 checks): bins and grade groups add up to active people, quarters add up to attendances, absences never exceed nominations, top-20% share in range, graceful no-previous-year message and the chart when data exists, table toggle, role redirects, no errors on empty data. A separate check confirmed that Erase everything keeps the Owner passcode and removes all records. Limits: Chromium only; real phones, Safari and Firefox untested.
+
 ## Version 7.7 test summary
 
 All earlier suites re-run and pass (t14 to t33). New suite t34, 23 checks: trainings and totals match the data, department sums equal active people, reach within 0 to 100, highlights present, year selector, management comments saved and shown, print content, Word and Excel downloads, role redirects, no page errors. Limits: Chromium only; the print dialog was replaced by a stub in the test; real phones, Safari and Firefox untested.

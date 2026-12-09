@@ -1,5 +1,11 @@
 # SkillLedger changelog
 
+## v7.8.0 (deeper analysis, real-data start)
+- **Deeper analysis** page (HR and Owner), for the chosen financial year and based on trainings that have ended: quarter by quarter; comparison with the year before (appears when two years of data exist); cost per attended hour for in-house, external, domestic and international training; learning hours per person with the share taken by the top 20%; average hours by grade; no-shows by department; feedback by month against the low-score line; days from joining to first training; and people with no training in six months. Each chart has a data table and PNG download.
+- Not shown on purpose: training versus people leaving, because the system does not record leaving dates.
+- **Private (real data) file fixed**: the Welcome screen no longer ticks "load fictional test records" by default and no longer says all data is fictional. New Owner button **Erase everything and start empty** (Settings, Data and backup) for anyone who loaded test records. Printed reports say "Confidential: contains employee information" in the private file; Terms of use show a personal-data note instead of the demonstration note.
+- Manual chapter 30 (EN/BN), Terms of use now chapter 31. Bangla text is mine and needs your review.
+
 ## v7.7.0 (annual report)
 - **Annual report** page (HR and Owner): one document for a financial year. It brings together trainings, attendances, hours, reach and cost; reach by department; best rated trainings; plan and budget; compliance; skill gaps; cases, development plans, onboarding and certificates; best rated trainers and vendors.
 - A list of **highlights** is written automatically from the numbers. HR adds **Management comments** in their own words; they appear in the report.
