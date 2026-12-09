@@ -21,6 +21,14 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
+### What is new in version 7.3
+
+- **Trainers and vendors register**: who they are, what they teach, what they charge, and how their sessions scored (matched from the Register by facilitator name). Plan items can name their trainer. CSV, Excel and Power BI table.
+
+| Trainers and vendors (laptop) | Trainers and vendors (phone) |
+|---|---|
+| ![Vendors](vendors.png) | ![Vendors on phone](vendors-phone.png) |
+
 ### What is new in version 7.2
 
 - **Annual training plan and budget**: plan the year from evidence (compliance, skill gaps, problem cases), set a budget by department, link each item to its training, and compare plan with what was spent. Download as CSV or Excel; included in the Power BI pack.

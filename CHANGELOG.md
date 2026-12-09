@@ -1,5 +1,14 @@
 # SkillLedger changelog
 
+## v7.3.0 (trainers and vendors register)
+- **Trainers and vendors** page (HR and Owner). One register for internal trainers, freelancers, training companies and institutes: name, type, company, phone, email, usual rate and unit, status (Active, Paused, Do not use), topics or competencies taught, notes.
+- **Learns from your trainings**: trainings are matched to a trainer by the facilitator name, so each row shows trainings given, average feedback, participants, cost per participant and last training, with a flag for low scores. Open a trainer to see every training delivered and any annual-plan items. Facilitator names in trainings that are not on the register are listed with Add to register.
+- **Chart** of feedback by trainer or vendor (red below your low-score line) with a data table.
+- **Annual plan** items can name their trainer or vendor; Do not use is not offered.
+- CSV and Excel download. Power BI pack now has nine tables plus ReadMe (new: Vendors).
+- Manual chapter 25 (EN/BN), Terms of use now chapter 26. Bangla text for all new screens (mine, needs your review). Demo has six fictional trainers and one unregistered facilitator.
+- Honest limits: the match depends on one spelling of the name; feedback is participants' score, not an assessment of the person; details live in this browser until the server version exists.
+
 ## v7.2.0 (annual training plan and budget)
 - **Annual plan** page (HR, Owner; heads of department see their own department, read only). Pick the financial year and plan items with department (or shared), source, month, people, hours, type, planned cost, status and a note.
 - **Suggested from the evidence**: compliance rules with people expired or due soon, competencies where people are below the required level, and open cases whose action includes training. Nothing is added unless you press Add to plan; items already planned are not suggested again.
