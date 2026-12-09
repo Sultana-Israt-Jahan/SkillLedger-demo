@@ -1,5 +1,12 @@
 # SkillLedger changelog
 
+## v7.6.0 (certificates)
+- **Certificates** page (HR and Owner issue and revoke; heads and managers see their own people; employees see theirs in My learning). HR picks an ended training and a validity (no expiry, 6, 12, 24 or 36 months) and issues certificates to everyone marked present; nobody gets two.
+- Each certificate has a number (CERT-year-0001), a check code, the training with dates, hours and facilitator, an optional expiry date and a printed signatory (set under **Signatory**). Download as **PNG** or **SVG** and print.
+- Status Valid, Expiring soon (60 days), Expired or Revoked; revoked certificates carry a REVOKED stamp and a reason. **Check a certificate** compares a code with those issued here.
+- CSV and Excel download. Power BI pack now has twelve tables plus ReadMe (new: Certificates). Manual chapter 28 (EN/BN), Terms of use now chapter 29. Bangla text is mine and needs your review. Demo has 124 fictional certificates.
+- Honest limits: the check code is an internal reference check, not legal or public proof; the certificate has a printed name, not a handwritten signature; everything lives in this browser until the server version exists.
+
 ## v7.5.0 (onboarding)
 - **Onboarding** page (HR, Owner, heads and line managers for their own people). A 90-day checklist for each new joiner with 13 standard steps in five phases (Day 1, Week 1, Month 1, Day 60, Day 90). Each step names who does it (HR, manager, employee or buddy) and a due date.
 - People who joined in the last six months without a checklist are listed at the top with **Start onboarding** (start date and buddy). Steps can be added, and open steps removed.
