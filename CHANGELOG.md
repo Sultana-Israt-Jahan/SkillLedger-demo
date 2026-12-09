@@ -1,5 +1,12 @@
 # SkillLedger changelog
 
+## v7.7.0 (annual report)
+- **Annual report** page (HR and Owner): one document for a financial year. It brings together trainings, attendances, hours, reach and cost; reach by department; best rated trainings; plan and budget; compliance; skill gaps; cases, development plans, onboarding and certificates; best rated trainers and vendors.
+- A list of **highlights** is written automatically from the numbers. HR adds **Management comments** in their own words; they appear in the report.
+- **Print or save as PDF**, **Word (.doc)**, Excel and CSV.
+- Manual chapter 29 (EN/BN), Terms of use now chapter 30. Bangla text is mine and needs your review.
+- Honest limits: training numbers count trainings that started in the year, and attendances, hours and cost count only trainings that have ended; compliance, skill gaps, development plans and certificate status show today's position, not year end; the Word file is a simple document, not a designed one.
+
 ## v7.6.0 (certificates)
 - **Certificates** page (HR and Owner issue and revoke; heads and managers see their own people; employees see theirs in My learning). HR picks an ended training and a validity (no expiry, 6, 12, 24 or 36 months) and issues certificates to everyone marked present; nobody gets two.
 - Each certificate has a number (CERT-year-0001), a check code, the training with dates, hours and facilitator, an optional expiry date and a printed signatory (set under **Signatory**). Download as **PNG** or **SVG** and print.

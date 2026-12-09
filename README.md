@@ -21,7 +21,15 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
-### What is new in version 7.6
+### What is new in version 7.7
+
+- **Annual report**: one report for a financial year with automatic highlights, department reach, best rated trainings, plan and budget, compliance, skill gaps, cases, development plans, onboarding, certificates and trainers; management comments; PDF, Word, Excel and CSV.
+
+| Annual report (laptop) | Annual report (phone) |
+|---|---|
+| ![Annual report](annual-report.png) | ![Annual report on phone](annual-report-phone.png) |
+
+### What was new in version 7.6
 
 - **Certificates**: certificates of completion for everyone who attended a training, with number, check code, optional expiry and printed signatory; download as PNG or SVG; status and revoke.
 
@@ -165,7 +173,7 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 
 ## Roadmap
 
-- **Next (v7.7 onward):** full-period report and wider insights; server version plan; bulk import.
+- **Next (v7.8 onward):** wider insights; server version plan; bulk import.
 - **Then:** server connection with real sign-in (free tier), so different people can use one shared dataset.
 - A Power BI dashboard built on the data pack.
 - Bulk import of past compliance completions and skill ratings.

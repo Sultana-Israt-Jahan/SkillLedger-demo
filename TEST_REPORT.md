@@ -37,6 +37,10 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.7 test summary
+
+All earlier suites re-run and pass (t14 to t33). New suite t34, 23 checks: trainings and totals match the data, department sums equal active people, reach within 0 to 100, highlights present, year selector, management comments saved and shown, print content, Word and Excel downloads, role redirects, no page errors. Limits: Chromium only; the print dialog was replaced by a stub in the test; real phones, Safari and Firefox untested.
+
 ## Version 7.6 test summary
 
 All earlier suites re-run and pass (t14 to t32; t24 now 70 with the twelve-table Power BI pack). New suite t33, 33 checks: seeded certificates with unique numbers and codes, valid SVG, issue without duplicates, PNG and SVG downloads (real PNG header), code check (valid, unknown, revoked), revoke with reason, filter, expiry, signatory, manager scope and read-only, employee card, trainer redirected, no page errors. Limits: Chromium only; real phones, Safari and Firefox untested.
