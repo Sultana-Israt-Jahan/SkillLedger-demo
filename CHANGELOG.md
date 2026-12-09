@@ -1,5 +1,12 @@
 # SkillLedger changelog
 
+## v7.5.0 (onboarding)
+- **Onboarding** page (HR, Owner, heads and line managers for their own people). A 90-day checklist for each new joiner with 13 standard steps in five phases (Day 1, Week 1, Month 1, Day 60, Day 90). Each step names who does it (HR, manager, employee or buddy) and a due date.
+- People who joined in the last six months without a checklist are listed at the top with **Start onboarding** (start date and buddy). Steps can be added, and open steps removed.
+- Manager or HR ticks steps; the employee sees **My first 90 days** in My learning and ticks only their own steps. *Complete a first training* ticks itself after attendance. Status On track, Behind or Completed; past-due steps flagged.
+- CSV and Excel download. Power BI pack now has eleven tables plus ReadMe (new: Onboarding). Manual chapter 27 (EN/BN), Terms of use now chapter 28. Bangla text is mine and needs your review. Demo has five fictional checklists.
+- Honest limits: the standard steps are fixed for now (edit per person); checklists live in this browser until the server version exists.
+
 ## v7.4.0 (individual development plans)
 - **Development plans** page (HR, Owner, department heads and line managers for their own people). One plan per person: where they want to grow, strengths, review date and up to eight goals. Each goal has a competency, level now and target, how it is learned (training, coaching, mentoring, stretch task, self study, job rotation), a due date and an optional linked training.
 - **Fill from skill gaps** starts the plan from the person's biggest gaps in the skill matrix and links the next planned training for that competency.

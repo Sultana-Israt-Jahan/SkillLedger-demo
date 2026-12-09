@@ -21,7 +21,19 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
-### What is new in version 7.4
+### What is new in version 7.5
+
+- **Onboarding**: a 90-day checklist for every new joiner (Day 1, Week 1, Month 1, Day 60, Day 90) with owners and due dates, a buddy, progress and a Behind flag. Employees tick their own steps in My learning.
+
+| Onboarding (laptop) | Onboarding (phone) |
+|---|---|
+| ![Onboarding](onboarding.png) | ![Onboarding on phone](onboarding-phone.png) |
+
+| One checklist |
+|---|
+| ![Checklist](onboarding-checklist.png) |
+
+### What was new in version 7.4
 
 - **Development plans**: a personal plan for each person (growth aim, strengths, up to eight goals with competency, levels, how, due date and linked training), started from skill gaps, agreed with the line manager and visible to the employee in My learning. Progress updates when linked trainings are attended.
 
@@ -141,7 +153,7 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 
 ## Roadmap
 
-- **Next (v7.5 onward):** annual plan and budget, trainers and vendors, onboarding, certificates; full-period report and wider insights.
+- **Next (v7.5 onward):** annual plan and budget, trainers and vendors, certificates; full-period report and wider insights.
 - **Then:** server connection with real sign-in (free tier), so different people can use one shared dataset.
 - A Power BI dashboard built on the data pack.
 - Bulk import of past compliance completions and skill ratings.
