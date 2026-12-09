@@ -21,7 +21,19 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
-### What is new in version 7.3
+### What is new in version 7.4
+
+- **Development plans**: a personal plan for each person (growth aim, strengths, up to eight goals with competency, levels, how, due date and linked training), started from skill gaps, agreed with the line manager and visible to the employee in My learning. Progress updates when linked trainings are attended.
+
+| Development plans (laptop) | Development plans (phone) |
+|---|---|
+| ![Development plans](idp.png) | ![Development plans on phone](idp-phone.png) |
+
+| One plan | Create or edit |
+|---|---|
+| ![Plan](idp-plan.png) | ![Form](idp-form.png) |
+
+### What was new in version 7.3
 
 - **Trainers and vendors register**: who they are, what they teach, what they charge, and how their sessions scored (matched from the Register by facilitator name). Plan items can name their trainer. CSV, Excel and Power BI table.
 
@@ -129,7 +141,7 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 
 ## Roadmap
 
-- **Next (v7.1, v7.2):** annual plan and budget, trainers and vendors, development plans, onboarding, certificates; full-period report and wider insights.
+- **Next (v7.5 onward):** annual plan and budget, trainers and vendors, onboarding, certificates; full-period report and wider insights.
 - **Then:** server connection with real sign-in (free tier), so different people can use one shared dataset.
 - A Power BI dashboard built on the data pack.
 - Bulk import of past compliance completions and skill ratings.

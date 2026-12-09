@@ -1,5 +1,13 @@
 # SkillLedger changelog
 
+## v7.4.0 (individual development plans)
+- **Development plans** page (HR, Owner, department heads and line managers for their own people). One plan per person: where they want to grow, strengths, review date and up to eight goals. Each goal has a competency, level now and target, how it is learned (training, coaching, mentoring, stretch task, self study, job rotation), a due date and an optional linked training.
+- **Fill from skill gaps** starts the plan from the person's biggest gaps in the skill matrix and links the next planned training for that competency.
+- **Agreement**: the manager agrees the plan; changing an agreed plan sets it back to draft. The employee sees the agreed plan in My learning, can comment and confirm they have read it.
+- **Progress**: a goal is done when the manager ticks it, or automatically when the linked training has ended and the person attended. Past-due goals are flagged. Status: Draft, Agreed, In progress, Completed.
+- CSV and Excel download. Power BI pack now has ten tables plus ReadMe (new: IDP). Manual chapter 26 (EN/BN), Terms of use now chapter 27. Bangla text for new screens is mine and needs your review. Demo has eleven fictional plans.
+- Honest limits: managers do not see their own plan on this page (HR does); plans live in this browser until the server version exists.
+
 ## v7.3.0 (trainers and vendors register)
 - **Trainers and vendors** page (HR and Owner). One register for internal trainers, freelancers, training companies and institutes: name, type, company, phone, email, usual rate and unit, status (Active, Paused, Do not use), topics or competencies taught, notes.
 - **Learns from your trainings**: trainings are matched to a trainer by the facilitator name, so each row shows trainings given, average feedback, participants, cost per participant and last training, with a flag for low scores. Open a trainer to see every training delivered and any annual-plan items. Facilitator names in trainings that are not on the register are listed with Add to register.

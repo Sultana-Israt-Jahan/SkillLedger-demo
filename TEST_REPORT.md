@@ -37,6 +37,10 @@ Known limits: security is browser-side only; files over 500 KB are refused; uplo
 - Regression of v6.0 tests (profile, reports, impact, role dashboards, phone widths) passed.
 - Not tested: opening the pack in Power BI itself, other browsers, two devices.
 
+## Version 7.4 test summary
+
+All earlier suites re-run and pass (t14 to t30, t24 now 70 with the ten-table Power BI pack). New suite t31, 28 checks: seeded plans, create, validation (goal required, target not below level), fill from gaps, agree, mark done, edit resets agreement, filters, exports, manager scope (no own plan), employee sees plan and confirms, trainer redirected, no page errors. Limits: Chromium only; real phones, Safari and Firefox untested.
+
 ## Version 7.3 test summary (Chromium, headless)
 
 | Area | Result |
