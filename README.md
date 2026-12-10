@@ -21,7 +21,13 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 - Owner passcode, viewer codes, lock states and a login log.
 - English and Bangla interface, three themes, built-in user manual.
 
-### What is new in version 7.8
+### What is new in version 7.9
+
+- **Starting with real data**: import skill levels; attendance import adds people who were not nominated; a recommended import order in the manual.
+
+![Import and tools with the new Skill levels card and a preview](import-preview.png)
+
+### What was new in version 7.8
 
 - **Deeper analysis**: quarters, year-on-year, cost per attended hour, hours per person and top-20% share, hours by grade, no-shows by department, feedback by month, days to first training for joiners, and people with no training in six months.
 

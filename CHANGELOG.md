@@ -1,5 +1,11 @@
 # SkillLedger changelog
 
+## v7.9.0 (starting with real data)
+- **Import skill levels**: new card in Import and tools with columns Employee ID, Competency, Level (1 to 5). Unknown employees, competencies not in your list, levels outside 1 to 5 and repeated pairs are shown as problems and skipped; nothing changes until you press Apply.
+- **Attendance import now adds people who were not nominated yet**, so past trainings can be loaded from a simple list (training code, employee ID, Present, Absent or Nominated). Inactive employees, unknown IDs and repeated rows are reported.
+- Manual chapter 16 now gives the order for starting with real data: employees, trainings, attendance, skill levels, results. Dates may be written 2026-03-15, 15/03/2026 or 15 Mar 2026.
+- Honest limits: the import reads CSV and .xlsx (not old .xls), up to 2 MB per file; it cannot import plans, certificates or cases (these are created inside the system).
+
 ## v7.8.0 (deeper analysis, real-data start)
 - **Deeper analysis** page (HR and Owner), for the chosen financial year and based on trainings that have ended: quarter by quarter; comparison with the year before (appears when two years of data exist); cost per attended hour for in-house, external, domestic and international training; learning hours per person with the share taken by the top 20%; average hours by grade; no-shows by department; feedback by month against the low-score line; days from joining to first training; and people with no training in six months. Each chart has a data table and PNG download.
 - Not shown on purpose: training versus people leaving, because the system does not record leaving dates.
