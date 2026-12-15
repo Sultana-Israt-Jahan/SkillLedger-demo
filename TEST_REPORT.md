@@ -1,4 +1,4 @@
-# SkillLedger v5.0 test report
+# SkillLedger test report (versions 5.0 to 7.9)
 
 Tested in headless Chromium (desktop and 390 px phone width). Not tested: real phones, Safari, Firefox, two devices, screen readers, Excel/Word opening exports.
 

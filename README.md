@@ -5,9 +5,11 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 
 **Live demo:** https://Sultana-Israt-Jahan.github.io/SkillLedger-demo/
 
+**Status:** Completed. Version 7.9 is the final public demo. No further development is planned here (see [Possible next steps](#possible-next-steps)).
+
 ![Dashboard](dashboard.png)
 
-## What it does (version 1)
+## Core features
 
 - Logs each training with 15 fields: title, dates, times, duration, type, scope, facilitator, learning targets, competencies, participants, venue, cost, feedback score and key improvements.
 - Calculates duration automatically as (end time − start time) × number of days. A manual override is shown as "Manual" and can be reset.
@@ -151,10 +153,6 @@ A personal HR-technology project by Sultana Israt Jahan, started as an "AI in HR
 | ![Register](register.png) | ![Reports](reports.png) |
 | ![Login](login.png) | ![Access](access.png) |
 
-## Documentation
-
-[SkillLedger_Documentation.pdf](SkillLedger_Documentation.pdf) (8 pages): problem, features, roles, impact model, compliance and skill gaps, design, responsible AI use, verification, limits and roadmap.
-
 ## Demo and full version
 
 This public page is a **demo build of the full system**. Every screen and feature is the same as in the full version: add and edit training, register, dashboard, improvement tracker, exports, access control, settings and the manual. In the demo only the data differs:
@@ -180,17 +178,18 @@ The demo opens on a login page with fictional accounts (tap one, then Enter). Em
 - Data stays in your own browser. Nothing is sent to a server, and nothing is shared between visitors.
 - The passcode and viewer codes are checked inside the browser. They keep casual visitors out but are not bank-level security. Use fictional data only.
 - A KPI that moves after training shows association, not proof. Benefit figures are estimates entered by HR.
-- Version 1 has no email or SMS, no live exchange rates and no sync between computers.
+- There is no email or SMS, no live exchange rates and no sync between computers.
 - Case approvals are checked inside one browser; approvals by several people on different devices need the server version. Attached files are limited to 400 KB each.
-- Compliance and skill levels come only from what HR and managers record plus attended trainings; there is no bulk import of past completions or ratings yet.
+- Compliance and skill levels come only from what HR and managers record plus attended trainings. Skill levels can be imported in bulk (version 7.9); bulk import of past compliance completions is not available.
 - Tested in Chromium only (see [test report](TEST_REPORT.md)).
 
-## Roadmap
+## Possible next steps
 
-- **Next:** server version plan (free tier) so colleagues can share the same data.
-- **Then:** server connection with real sign-in (free tier), so different people can use one shared dataset.
+These are suggestions, not commitments. The demo is a complete single-user tool that runs in the browser.
+
+- For teams that want to run it with shared data: connect a free-tier backend (for example Supabase) with real sign-in, so several people use one dataset.
 - A Power BI dashboard built on the data pack.
-- Bulk import of past compliance completions and skill ratings.
+- Bulk import of past compliance completions.
 - Bangla wording review by a native reviewer.
 
 ## How it was built
@@ -201,4 +200,4 @@ The system was designed and specified by the author and built with AI assistance
 
 Sultana Israt Jahan. MSc in Biotechnology and Genetic Engineering; PGD in Applied Human Resource Management (ongoing).
 
-See [CHANGELOG](CHANGELOG.md) for versions.
+See [CHANGELOG](CHANGELOG.md) for versions and [LICENSE](LICENSE) for terms of use. More of my work: [github.com/Sultana-Israt-Jahan](https://github.com/Sultana-Israt-Jahan).

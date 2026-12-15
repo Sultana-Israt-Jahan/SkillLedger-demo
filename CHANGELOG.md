@@ -10,27 +10,27 @@
 - **Deeper analysis** page (HR and Owner), for the chosen financial year and based on trainings that have ended: quarter by quarter; comparison with the year before (appears when two years of data exist); cost per attended hour for in-house, external, domestic and international training; learning hours per person with the share taken by the top 20%; average hours by grade; no-shows by department; feedback by month against the low-score line; days from joining to first training; and people with no training in six months. Each chart has a data table and PNG download.
 - Not shown on purpose: training versus people leaving, because the system does not record leaving dates.
 - **Private (real data) file fixed**: the Welcome screen no longer ticks "load fictional test records" by default and no longer says all data is fictional. New Owner button **Erase everything and start empty** (Settings, Data and backup) for anyone who loaded test records. Printed reports say "Confidential: contains employee information" in the private file; Terms of use show a personal-data note instead of the demonstration note.
-- Manual chapter 30 (EN/BN), Terms of use now chapter 31. Bangla text is mine and needs your review.
+- Manual chapter 30 (EN/BN), Terms of use now chapter 31. Bangla text has not yet been reviewed by a native speaker.
 
 ## v7.7.0 (annual report)
 - **Annual report** page (HR and Owner): one document for a financial year. It brings together trainings, attendances, hours, reach and cost; reach by department; best rated trainings; plan and budget; compliance; skill gaps; cases, development plans, onboarding and certificates; best rated trainers and vendors.
 - A list of **highlights** is written automatically from the numbers. HR adds **Management comments** in their own words; they appear in the report.
 - **Print or save as PDF**, **Word (.doc)**, Excel and CSV.
-- Manual chapter 29 (EN/BN), Terms of use now chapter 30. Bangla text is mine and needs your review.
+- Manual chapter 29 (EN/BN), Terms of use now chapter 30. Bangla text has not yet been reviewed by a native speaker.
 - Honest limits: training numbers count trainings that started in the year, and attendances, hours and cost count only trainings that have ended; compliance, skill gaps, development plans and certificate status show today's position, not year end; the Word file is a simple document, not a designed one.
 
 ## v7.6.0 (certificates)
 - **Certificates** page (HR and Owner issue and revoke; heads and managers see their own people; employees see theirs in My learning). HR picks an ended training and a validity (no expiry, 6, 12, 24 or 36 months) and issues certificates to everyone marked present; nobody gets two.
 - Each certificate has a number (CERT-year-0001), a check code, the training with dates, hours and facilitator, an optional expiry date and a printed signatory (set under **Signatory**). Download as **PNG** or **SVG** and print.
 - Status Valid, Expiring soon (60 days), Expired or Revoked; revoked certificates carry a REVOKED stamp and a reason. **Check a certificate** compares a code with those issued here.
-- CSV and Excel download. Power BI pack now has twelve tables plus ReadMe (new: Certificates). Manual chapter 28 (EN/BN), Terms of use now chapter 29. Bangla text is mine and needs your review. Demo has 124 fictional certificates.
+- CSV and Excel download. Power BI pack now has twelve tables plus ReadMe (new: Certificates). Manual chapter 28 (EN/BN), Terms of use now chapter 29. Bangla text has not yet been reviewed by a native speaker. Demo has 124 fictional certificates.
 - Honest limits: the check code is an internal reference check, not legal or public proof; the certificate has a printed name, not a handwritten signature; everything lives in this browser until the server version exists.
 
 ## v7.5.0 (onboarding)
 - **Onboarding** page (HR, Owner, heads and line managers for their own people). A 90-day checklist for each new joiner with 13 standard steps in five phases (Day 1, Week 1, Month 1, Day 60, Day 90). Each step names who does it (HR, manager, employee or buddy) and a due date.
 - People who joined in the last six months without a checklist are listed at the top with **Start onboarding** (start date and buddy). Steps can be added, and open steps removed.
 - Manager or HR ticks steps; the employee sees **My first 90 days** in My learning and ticks only their own steps. *Complete a first training* ticks itself after attendance. Status On track, Behind or Completed; past-due steps flagged.
-- CSV and Excel download. Power BI pack now has eleven tables plus ReadMe (new: Onboarding). Manual chapter 27 (EN/BN), Terms of use now chapter 28. Bangla text is mine and needs your review. Demo has five fictional checklists.
+- CSV and Excel download. Power BI pack now has eleven tables plus ReadMe (new: Onboarding). Manual chapter 27 (EN/BN), Terms of use now chapter 28. Bangla text has not yet been reviewed by a native speaker. Demo has five fictional checklists.
 - Honest limits: the standard steps are fixed for now (edit per person); checklists live in this browser until the server version exists.
 
 ## v7.4.0 (individual development plans)
@@ -38,7 +38,7 @@
 - **Fill from skill gaps** starts the plan from the person's biggest gaps in the skill matrix and links the next planned training for that competency.
 - **Agreement**: the manager agrees the plan; changing an agreed plan sets it back to draft. The employee sees the agreed plan in My learning, can comment and confirm they have read it.
 - **Progress**: a goal is done when the manager ticks it, or automatically when the linked training has ended and the person attended. Past-due goals are flagged. Status: Draft, Agreed, In progress, Completed.
-- CSV and Excel download. Power BI pack now has ten tables plus ReadMe (new: IDP). Manual chapter 26 (EN/BN), Terms of use now chapter 27. Bangla text for new screens is mine and needs your review. Demo has eleven fictional plans.
+- CSV and Excel download. Power BI pack now has ten tables plus ReadMe (new: IDP). Manual chapter 26 (EN/BN), Terms of use now chapter 27. Bangla text for new screens has not yet been reviewed by a native speaker. Demo has eleven fictional plans.
 - Honest limits: managers do not see their own plan on this page (HR does); plans live in this browser until the server version exists.
 
 ## v7.3.0 (trainers and vendors register)
@@ -47,7 +47,7 @@
 - **Chart** of feedback by trainer or vendor (red below your low-score line) with a data table.
 - **Annual plan** items can name their trainer or vendor; Do not use is not offered.
 - CSV and Excel download. Power BI pack now has nine tables plus ReadMe (new: Vendors).
-- Manual chapter 25 (EN/BN), Terms of use now chapter 26. Bangla text for all new screens (mine, needs your review). Demo has six fictional trainers and one unregistered facilitator.
+- Manual chapter 25 (EN/BN), Terms of use now chapter 26. Bangla text for all new screens (wording not yet reviewed by a native speaker). Demo has six fictional trainers and one unregistered facilitator.
 - Honest limits: the match depends on one spelling of the name; feedback is participants' score, not an assessment of the person; details live in this browser until the server version exists.
 
 ## v7.2.0 (annual training plan and budget)
@@ -56,7 +56,7 @@
 - **Budget by department** (plus a shared line): budget, planned, spent, left, and an Over budget flag. Charts for budget used by department and plan by month, each with a data table.
 - **Link to the real training**: choosing a training from the register turns the item into Scheduled or Delivered and takes Spent from that training's cost.
 - **Download**: plan and budget as CSV or Excel for the selected year. Power BI pack now has eight tables plus ReadMe (new: Plan).
-- Manual chapter 24 (EN/BN), Terms of use now chapter 25. Bangla text for all new screens (mine, needs your review). Demo has ten fictional plan items and department budgets.
+- Manual chapter 24 (EN/BN), Terms of use now chapter 25. Bangla text for all new screens (wording not yet reviewed by a native speaker). Demo has ten fictional plan items and department budgets.
 - Honest limits: Spent counts only linked trainings; plans and budgets live in this browser until the server version exists; trainers or vendors, individual development plans, onboarding and certificates are still to come.
 
 ## v7.1.0 (polish: phone-safe charts, who was reached, daily to-do, 5-Whys, signature images)
@@ -67,7 +67,7 @@
 - **Cases, 5 Whys**: a built-in, editable question bank per root cause. Questions follow the causes ticked; answers are saved with the case and printed in the report. Add your own questions per case; HR and the Owner can edit the bank. **Ask AI (copy prompt)** builds a ready prompt from the case and answers so far to paste into any AI chat (no AI runs inside the page; it is a static page with no server).
 - **Signatures**: each signer draws or uploads a signature image once (remembered on that browser) and it appears in the approval and closing tables and in the report. The fingerprint moved to a small "Integrity details" line. The image is part of the signed fingerprint.
 - **Comments**: per step, typed online or written on paper with the scan attached; the scan shows inline next to the step and in the report. Attachments show inline previews (images) or open in a new tab (PDF).
-- Bangla text for all new screens (mine, needs your review). Version number 7.1.0.
+- Bangla text for all new screens (wording not yet reviewed by a native speaker). Version number 7.1.0.
 - Honest limits: a drawn signature is an internal approval, not a legal digital signature; signatures and the question bank live in the browser that holds them until a server version exists; scans stay small (400 KB).
 
 ## v7.0.0 (problem cases: root cause first, staged approval, signed closing report)
@@ -79,7 +79,7 @@
 - **Insights**: root causes found, actions chosen with closed-case outcomes, and a heat map of which action was chosen for which root cause.
 - **Privacy**: a case is visible only to its owner, the team head and division head concerned, HR and the Owner. Employees see only the agreed support plan in My learning. Trainers and viewers see no cases. Nobody can open a case about themselves except HR.
 - "Open a case" shortcuts from Skills (closing the gaps) and Compliance (rules).
-- Power BI pack now has seven tables plus ReadMe (new: Cases, HR only). Manual chapter 23 (EN/BN), Terms now chapter 24. Bangla text for all new screens (mine, needs your review).
+- Power BI pack now has seven tables plus ReadMe (new: Cases, HR only). Manual chapter 23 (EN/BN), Terms now chapter 24. Bangla text for all new screens (wording not yet reviewed by a native speaker).
 - Honest limits: approvals by several people on different devices need the server version; attachments are small because browser storage is small; history shows what was tried, not what caused the result.
 
 ## v6.2.0 (compliance tracking and skill-gap matrix)
@@ -87,7 +87,7 @@
 - **Skills**: new page. Role profiles (designation in a department, department, or everyone; the most specific wins) set required levels 1 to 5. HR and line managers rate people by tapping a cell; heads and managers can rate only people in their scope, never themselves; employees cannot rate. Matrix of current over required, heat map of average gap, people below required by competency, Closing the gaps with upcoming trainings, CSV and Excel.
 - Employees see My mandatory training and My skills compared with my role in My learning; heads and managers get summary cards in Team view and the two pages for their own people. Employees and trainers are redirected away from the two pages.
 - Power BI pack now has six tables (new: Compliance, SkillGap).
-- Manual chapter 22 (EN/BN), Terms now chapter 23. Bangla text for all new screens (mine, needs your review).
+- Manual chapter 22 (EN/BN), Terms now chapter 23. Bangla text for all new screens (wording not yet reviewed by a native speaker).
 - Honest limits: a level is only what a person rated, never inferred from attendance; no bulk import of past completions or ratings yet; data stays in the browser.
 
 ## v6.1.0 (employee sign-in from the database, live roles, Power BI pack)
@@ -105,7 +105,7 @@
 - **Training impact**: in every Training file, HR can enter applied-on-the-job %, estimated money benefit and up to four KPIs (before, after, target, optional comparison group). The system shows Kirkpatrick levels 1 to 4, ROI, an effectiveness index and a verdict, and downloads a one-training outcome sheet (CSV, Excel, PDF).
 - **Insights page**: evidence by Kirkpatrick level, outcome explorer for one training, nomination-to-pass funnel, KPI change, ROI, most and least effective trainings, coverage by department, department by month heat map, learning by time with the company, new joiners not yet trained, hours by grade. Every chart has a data table view and a PNG download.
 - **Role dashboards**: Employee (attendance donut, test scores with pass mark, upcoming and running trainings), Line manager and Head (12-month coverage, hours per person, tenure, people needing attention, new joiners), Trainer (feedback and pass rate per training, attendance, schedule).
-- Demo data now carries joining dates, KPIs, applied % and benefits (fictional). Bangla text for all new screens and manual chapters 18 to 20 (mine, needs your review).
+- Demo data now carries joining dates, KPIs, applied % and benefits (fictional). Bangla text for all new screens and manual chapters 18 to 20 (wording not yet reviewed by a native speaker).
 - Honest limits: a KPI that moves after training shows association, not proof; benefit is an HR estimate; missing data is shown as missing. Data still lives in the browser; roles and passcodes are enforced in the browser only.
 
 ## v5.1.0 (header, recovery, Access panel, Excel import)
@@ -125,7 +125,7 @@
 - Reports period: All time, Financial year, Calendar year, One month, Month to month; the chosen period is shown under the table and applies to every export. New report: L&D scorecard by department (coverage, hours per employee, cost per employee, cost per hour, attendance, pass rate).
 - Demo now opens on a real login page listing fictional demo accounts; one tap fills and signs in. Role switcher replaced by Sign out so the demo behaves like the full version.
 - Assessment results keep each person's answers (older results show no review). Manual chapter 17 added (EN/BN), chapters 12 updated.
-- Honest limits: IDs and passcodes are checked inside the browser (casual security, not server security); an account works only in the browser holding the data; uploaded files are stored, not read (except CSV/text); HR Manager and HR Executive have the same permissions (title only); only the Owner creates accounts. Bangla text is mine and needs your review.
+- Honest limits: IDs and passcodes are checked inside the browser (casual security, not server security); an account works only in the browser holding the data; uploaded files are stored, not read (except CSV/text); HR Manager and HR Executive have the same permissions (title only); only the Owner creates accounts. Bangla text has not yet been reviewed by a native speaker.
 
 ## v4.0.0 (Phase 4: import, merge, follow-up, Lumi)
 - Import and tools page: CSV import with template download and a preview before anything changes. Employees, trainings, attendance and assessment results (paper or offline exams). Problem rows are listed and skipped; duplicates are caught.
